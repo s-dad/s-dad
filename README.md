@@ -1,6 +1,6 @@
 <h1 >Access Granted – Hello, I'm Safia! 👩‍💻</h1>
 
-<p>☁️ <strong> Bachelor of Science in Cloud Computing Student @ Franklin University</strong></p>
+
 
 <div >
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
