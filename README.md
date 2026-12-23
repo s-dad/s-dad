@@ -34,10 +34,6 @@
 ![](https://streak-stats.demolab.com/?user=s-dad&theme=blue-green&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=s-dad&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-
-  
-  <h3>⚡ Recent Projects:</h3>
-CloudPaw - Pet adoption web app (HTML, CSS, JavaScript) with a GitHub Actions CI/CD pipeline. Building a Node.js backend and database, then migrating to AWS.<br>        
 </p>
 
 
